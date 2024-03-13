@@ -1,0 +1,1 @@
+Fuel Finder est un outils vous permettant de repérer les stations essences (données extraites de data.gouv.fr) à partir de votre localisation : saisissez la ville souhaitée et vous en connaîtrait les stations essences.
